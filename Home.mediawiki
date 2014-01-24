@@ -5,7 +5,7 @@ Ideas for further development (work in progress)
 !Idea
 !Description
 !Developer
-!Status
+!Status / Contact
 |-
 |Remove Qt3 GUI Support
 |Some leftover classes from Q3Support (e.g. Q3VBoxLayout); OctaveWindow, paintings/ID_Dialog, diagram/DiagramDialog...)
@@ -15,7 +15,7 @@ Ideas for further development (work in progress)
 |Remove Qt3 Collection Classes
 |Remove classes such as Q3PtrList
 |
-|two branches, "remove_Qt3PtrList" and "port-Q3PtrList". Assume "remove_Qt3PtrList" is latest one(?), overall status unclear
+|two branches, "remove_Qt3PtrList" and "port-Q3PtrList". Assume "remove_Qt3PtrList" is latest one(?), overall status??
 |-
 |Move to QGraphicsFramework
 |long term goal
@@ -27,10 +27,31 @@ schematic -> QGraphicsScene / View, components-> QGraphicsItems
 |
 |one branch "new_GraphicsView" on sourceforge git, one at Github https://github.com/guitorri/qucs/tree/GraphicsView; proof of concept: https://github.com/ClemensFMN/QucsQT5PoC
 |-
+|Qucs Verilog-A dynamic loader
+|
+|
+|Guilherme
+|-
+|Extend QucsConv to work with later Spice versions
+|
+* Evaluate what the current implementation of qucsconv is already capable doing
+* Upgrade qucsconv to the dialect of SPICE implemented by Xyce(?)
+* Export qucs schematics as spice netlist
+|
+|
+|-
+|Octave-Qucs Integration
+|
+|
+|Richard
+|-
+|Python-Qucs
+|Use Python to control qucs simulations; to e.g. perform sensitivity analysis / circuit optimization. Currently python starts qucs anew for every simulation; maybe a tighter integration is possible
+|
+|First ideas at https://github.com/ClemensFMN/QucsPython
+|-
 |x
 |x
 |x
 |x
 |}
-
-Some text...
