@@ -18,9 +18,14 @@ Ideas for further development (work in progress)
 |two branches, "remove_Qt3PtrList" and "port-Q3PtrList". Assume "remove_Qt3PtrList" is latest one(?), overall status unclear
 |-
 |Move to QGraphicsFramework
+|long term goal
+* future-proof, makes use of modern Qt features and architecture
+* better performance (issue)
+* higher abstracion level -> code becomes easier to maintain
+
+schematic -> QGraphicsScene / View, components-> QGraphicsItems
 |
-|
-|one branch "new_GraphicsView" on sourceforge git, one at Github https://github.com/guitorri/qucs/tree/GraphicsView
+|one branch "new_GraphicsView" on sourceforge git, one at Github https://github.com/guitorri/qucs/tree/GraphicsView; proof of concept: https://github.com/ClemensFMN/QucsQT5PoC
 |-
 |x
 |x
