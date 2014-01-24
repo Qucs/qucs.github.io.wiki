@@ -1,0 +1,31 @@
+Ideas for further development (work in progress)
+
+
+{| border="1" cellpadding="20" cellspacing="0"
+!Idea
+!Description
+!Developer
+!Status
+|-
+|Remove Qt3 GUI Support
+|Some leftover classes from Q3Support (e.g. Q3VBox)
+|
+|Ongoing
+|-
+|Remove Qt3 Collection Classes
+|Remove classes such as Q3PtrList
+|
+|two branches(?)
+|-
+|Move to QGraphicsFramework
+|
+|
+|??
+|-
+|x
+|x
+|x
+|x
+|}
+
+Some text...
