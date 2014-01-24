@@ -8,19 +8,19 @@ Ideas for further development (work in progress)
 !Status
 |-
 |Remove Qt3 GUI Support
-|Some leftover classes from Q3Support (e.g. Q3VBox)
+|Some leftover classes from Q3Support (e.g. Q3VBoxLayout); OctaveWindow, paintings/ID_Dialog, diagram/DiagramDialog...)
 |
-|Ongoing
+|Ongoing, commits to master
 |-
 |Remove Qt3 Collection Classes
 |Remove classes such as Q3PtrList
 |
-|two branches(?)
+|two branches, "remove_Qt3PtrList" and "port-Q3PtrList". Assume "remove_Qt3PtrList" is latest one(?), overall status unclear
 |-
 |Move to QGraphicsFramework
 |
 |
-|??
+|one branch "new_GraphicsView" on sourceforge git, one at Github https://github.com/guitorri/qucs/tree/GraphicsView
 |-
 |x
 |x
