@@ -30,7 +30,7 @@ schematic -> QGraphicsScene / View, components-> QGraphicsItems
 |Qucs Verilog-A dynamic loader
 |
 |Guilherme
-|Basic dynamic loading mechanism in place. Difficulty in registering loaded classes/objects into QucsAtor.
+|See branch "dynamic-loader". Basic dynamic loading mechanism in place. Difficulty in registering loaded classes/objects into QucsAtor.
 |-
 |Extend QucsConv to work with later Spice versions
 |
