@@ -15,7 +15,7 @@ Ideas for further development (work in progress)
 |Remove Qt3 Collection Classes
 |Remove classes such as Q3PtrList
 |
-|two branches, "remove_Qt3PtrList" and "port-Q3PtrList". Assume "remove_Qt3PtrList" is latest one(?), overall status??
+|See branch "remove_Qt3PtrList". The status is that all the Qt3PtlList references were removed. The code is capable of *loading* schematics. The creation of schematics was not yet migrated. To avoid duplication of work I believe the remaining work has to be done considering the changes QGraphicsFramework will bring.
 |-
 |Move to QGraphicsFramework
 |long term goal
@@ -29,8 +29,8 @@ schematic -> QGraphicsScene / View, components-> QGraphicsItems
 |-
 |Qucs Verilog-A dynamic loader
 |
-|
 |Guilherme
+|Basic dynamic loading mechanism in place. Difficulty in registering loaded classes/objects into QucsAtor.
 |-
 |Extend QucsConv to work with later Spice versions
 |
@@ -42,8 +42,8 @@ schematic -> QGraphicsScene / View, components-> QGraphicsItems
 |-
 |Octave-Qucs Integration
 |
-|
 |Richard
+|
 |-
 |Python-Qucs
 |Use Python to control qucs simulations; to e.g. perform sensitivity analysis / circuit optimization. Currently python starts qucs anew for every simulation; maybe a tighter integration is possible
