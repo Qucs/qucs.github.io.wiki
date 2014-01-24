@@ -46,7 +46,9 @@ schematic -> QGraphicsScene / View, components-> QGraphicsItems
 |
 |-
 |Python-Qucs
-|Use Python to control qucs simulations; to e.g. perform sensitivity analysis / circuit optimization. Currently python starts qucs anew for every simulation; maybe a tighter integration is possible
+|Use Python to control qucs simulations; to e.g. perform sensitivity analysis / circuit optimization. Currently python starts qucs anew for every simulation; maybe a tighter integration is possible.
+Add circuit design routines to Qucs component netlists using Python scripts. This feature increases
+the power of individual Qucs components in that their specification can be set prior to simulation. 
 |
 |First ideas at https://github.com/ClemensFMN/QucsPython
 |-
