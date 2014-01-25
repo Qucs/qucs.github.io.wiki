@@ -60,7 +60,6 @@ the power of individual Qucs components in that their specification can be set p
 |This is an on-going task from the past but significantly 
 higher numbers of models will be published once the Qucs 
 Verilog-A dynamic loader is fully functional.
-|
 |Ongoing,commits to master
 |-
 |x
