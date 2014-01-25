@@ -53,7 +53,6 @@ the power of individual Qucs components in that their specification can be set p
 |First ideas at https://github.com/ClemensFMN/QucsPython
 |-
 |Component model and circuit macromodel development
-|
 * Long term goal to improve the performance of existing models and to add new models to the Qucs package.
 * Use Verilog-A, EDD, RFEDD, subcircuits and macromodels for this task.
 * Improve the documentation available for existing models and to publish full documentation with all new models.
@@ -62,7 +61,7 @@ the power of individual Qucs components in that their specification can be set p
 higher numbers of models will be published once the Qucs 
 Verilog-A dynamic loader is fully functional.
 |
-|Ongoing, commits to master
+|Ongoing,commits to master
 |-
 |x
 |x
