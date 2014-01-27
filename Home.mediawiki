@@ -10,7 +10,7 @@ Ideas for further development (work in progress)
 |Remove Qt3 GUI Support
 |Some leftover classes from Q3Support (e.g. Q3VBoxLayout); OctaveWindow, paintings/ID_Dialog, diagram/DiagramDialog...)
 |
-|Ongoing, commits to master
+|Ongoing, commits to master (see [[Qt3GUISupport]])
 |-
 |Remove Qt3 Collection Classes
 |Remove classes such as Q3PtrList
@@ -23,6 +23,7 @@ Ideas for further development (work in progress)
 * better performance (issue)
 * higher abstracion level -> code becomes easier to maintain
 
+(see [[QGraphicsFramework]])
 schematic -> QGraphicsScene / View, components-> QGraphicsItems
 |
 |one branch "new_GraphicsView" on sourceforge git, one at Github https://github.com/guitorri/qucs/tree/GraphicsView; proof of concept: https://github.com/ClemensFMN/QucsQT5PoC
