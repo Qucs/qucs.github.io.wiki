@@ -8,7 +8,7 @@ Ideas for further development (work in progress)
 !Status / Contact
 |-
 |Remove Qt3 GUI Support
-|Some leftover classes from Q3Support (e.g. Q3VBoxLayout); OctaveWindow, paintings/ID_Dialog, diagram/DiagramDialog...)
+|Some leftover classes from Q3Support (e.g. Q3VBoxLayout): paintings/ID_Dialog, diagram/DiagramDialog...)
 |
 |Ongoing, commits to master (see [[Qt3GUISupport]])
 |-
@@ -19,14 +19,8 @@ Ideas for further development (work in progress)
 |-
 |Move to QGraphicsFramework
 |long term goal
-* future-proof, makes use of modern Qt features and architecture
-* better performance (issue)
-* higher abstracion level -> code becomes easier to maintain
-
-(see [[QGraphicsFramework]])
-schematic -> QGraphicsScene / View, components-> QGraphicsItems
 |
-|one branch "new_GraphicsView" on sourceforge git, one at Github https://github.com/guitorri/qucs/tree/GraphicsView; proof of concept: https://github.com/ClemensFMN/QucsQT5PoC
+|see [[QGraphicsFramework]]
 |-
 |Qucs Verilog-A dynamic loader
 |
