@@ -57,6 +57,11 @@ higher numbers of models will be published once the Qucs
 Verilog-A dynamic loader is fully functional.
 Ongoing, commits to master.
 |-
+|Refactorings
+|General Ideas for refactoring the code base to improvie readability, maintainability...
+|
+|Ongoing, commits to master (see [[Refactoring]])
+|-
 |x
 |x
 |x
