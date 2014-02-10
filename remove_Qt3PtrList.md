@@ -1,0 +1,3 @@
+The status is that all the Qt3PtlList references were removed. The code is capable of *loading* schematics. The creation of schematics was not yet migrated. To avoid duplication of work I believe the remaining work has to be done considering the changes QGraphicsFramework will bring.
+
+The branch is quite old & the main branch has developed significantly -> Next step would be (imho) to merge master back into this branch, clean out the merge conflicts, try to stabilize remove_Qt3PtrList and merge back into master. If I only had more time ;-)
