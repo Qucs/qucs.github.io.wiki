@@ -15,7 +15,7 @@ Ideas for further development (work in progress)
 |Remove Qt3 Collection Classes
 |Remove classes such as Q3PtrList
 |
-|See branch "remove_Qt3PtrList". The status is that all the Qt3PtlList references were removed. The code is capable of *loading* schematics. The creation of schematics was not yet migrated. To avoid duplication of work I believe the remaining work has to be done considering the changes QGraphicsFramework will bring.
+|See branch [[remove_Qt3PtrList]].
 |-
 |Move to QGraphicsFramework
 |long term goal
