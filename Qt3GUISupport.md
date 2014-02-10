@@ -4,4 +4,8 @@ This manual work has been ongoing since ~end of 2012 and is mostly complete. The
 
 The porting can be done in a very localized manner (typically, replace classes and adapt some methods calls) - no "big" changes across several modules / files have to be made!
 
-One big issue is the widespread use of 
+Typically, changing from Qt3Support to newer classes does not cause big optical changes - mostly cosmetic changes are made (e.g. nicer spacings of elements, more intuitive flows in dialogs...). Filedialogs have a, more modern look & feel.
+
+One big issue is the widespread use of the Qt3Support class Q3PtrList (see separate item in the main table).
+
+Mid-term goal is the removal of the Qt3Support requirement - This will allows Qucs to run under Qt5!
