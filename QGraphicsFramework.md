@@ -13,7 +13,7 @@ The proposal is to make all components subclasses of QGraphicsItem and the schem
 
 * In the move we should attempt to clearly separate the logic from the graphics and UI. That would make easier if we decide to change again the graphics in the future.
 
-## Alternatives
+### Alternatives
 
 * Another option is to redesign the graphics around the recent Qt QML. QML [[wiki](http://en.wikipedia.org/wiki/QML)] [[Qt](http://qt-project.org/doc/qt-5.0/qtqml/qtqml-index.html)] is a javascript-base declarative language for designing UI interfaces. It is meant to make use of OpenGL and used in touch based devices. Supposedly it performs better than QGraphicsFramework (which is said not to receive any further performance improvements). This move would mean that the Qucs GUI logic and graphics need to be clearly separated, which is not a bad thing, perhaps very laborious task.
 
