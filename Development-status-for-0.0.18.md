@@ -1,4 +1,3 @@
-
 # Qucs 0.0.18 development status
 
 Below we have a some information and statistics about the development since release 0.0.17 till now (2014.02.11) on the 0.0.18 (master branch).
@@ -9,10 +8,10 @@ Below we have a some information and statistics about the development since rele
  * Qucs 0.0.17 (Source)   2013.06.23 - 2014.02.11 (233 days) = 9321  downloads ~ 41 downloads/day
  * Qucs 0.0.17 (Windows)  2013.06.23 - 2014.02.11 (233 days) = 34216 downloads ~ 103 downloads/day
  * Qucs 0.0.17 (OS X)     2013.10.13 - 2014.02.11 (121 days) = 3447  downloads ~ 28  downloads/day
-
  * Qucs at Frans Schreuder ppa:qucs/qucs ?
 
 ## Bugs assigned to 0.0.18 (SourceForge):
+
  * closed: 32
  * open: 12
 
@@ -357,7 +356,11 @@ crobarcro (31):
 
 ## Translation status
 
-Translations were added to Russian and Portuguese(BR). Translation files were updated to reflect latest code changes. We should recruit more translators to improve the numbers.
+Translations were added to Russian and Portuguese(BR).
+
+Translation files were updated to reflect latest code changes. 
+
+We should recruit more translators to improve the numbers.
 
 Translation status can be seen below:
 
