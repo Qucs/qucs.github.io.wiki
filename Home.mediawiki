@@ -25,7 +25,7 @@ Ideas for further development (work in progress)
 |Qucs Verilog-A dynamic loader
 |
 |Guilherme
-|See branch "dynamic-loader". Basic dynamic loading mechanism in place. Difficulty in registering loaded classes/objects into QucsAtor.
+|see [[Notes Verilog A dynamic loader]]
 |-
 |Extend QucsConv to work with later Spice versions
 |
