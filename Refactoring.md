@@ -4,3 +4,6 @@ module.h defines the "creator" function: `typedef Element * (* pInfoFunc) (QStri
 
 Idea is to make the name & icon filename member of the element class (these are attributes of an element!) and define the "creator" function as `Element * (* pInfoFunc) (bool)`.
 Requires changes in the element class, all component classes, and all code using the "creator" function (-> has a rather high impact).
+
+
+Replace `qucs-core/src/hash.{h,cpp}` functionality with `stc::hash` or equivalent
