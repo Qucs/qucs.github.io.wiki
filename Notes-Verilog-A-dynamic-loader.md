@@ -1,4 +1,3 @@
-
 # Notes on loading Verilog-A modules dynamically
 
 ## Proposed workflow
@@ -20,7 +19,7 @@ The following is supported since 0.0.16 (see Mike Notes). Se below for proposal 
 
  * The `VA` is added to the project
    * syntax highlight is active
- * Press `F9`, Qucs generate symbol
+ * Press `F9-Edit Text Symbol`, Qucs generate symbol
  * User edit symbol, save
    * save symbol emits C++ code (`[module].dat`) with Lines, Texts, Ports,…, to be integrated into Qucs
 
@@ -36,10 +35,13 @@ The following is supported since 0.0.16 (see Mike Notes). Se below for proposal 
 
 ### Proposed approach for dynamic loading of symbols and properties:
 
- * modify the `F9` function to emit an easy to parse symbol file with Lines, Texts…
+ * modify the `F9` function to 
+   * modify `Schematic::saveSymbolCpp`
+   * emit an easy to parse symbol file with Lines, Texts…
    * let us call it `[module]_symbol.dat`
 
- * create a modified `qucsMODULEguiLoad.xml` to process `VA` and generate an easy to parse file containing Description, Properties,…
+ * create a modified `qucsMODULEguiLoad.xml` to 
+   * process `VA` and generate an easy to parse file containing Description, Properties,…
    * let us call it `[module]_props.dat`
 
  * add a generic component place holder `vadynamic` derived from base class `Component`
