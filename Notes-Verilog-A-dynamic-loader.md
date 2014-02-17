@@ -35,10 +35,17 @@ The following is supported since 0.0.16 (see Mike Notes). Se below for proposal 
 
 ### Proposed approach for dynamic loading of symbols and properties:
 
- * modify the `F9` function to 
-   * modify `Schematic::saveSymbolCpp`
-   * emit an easy to parse symbol file with Lines, Texts…
-   * let us call it `[module]_symbol.dat`
+ * modify the `F9` function
+   * `Schematic::saveDocument()` calls `saveSymbolCpp ()`
+   * `SymbolPaints` is appended as the symbol is drawn.
+   * does it loadind `[module].sym` appends to `SymbolPaints`?? 
+   * modify `Schematic::saveSymbolCpp` in `schematic_file.cpp`
+     * it streams the symbol `SymbolPaintings` to C++, terminals, bounding box, texts
+     * each painting has a method to emit c++ ex. `Arrow::saveCpp()`
+     * TODO emit an easy to parse symbol file with Lines, Texts…
+
+   * let us call the modified output `[module]_symbol.dat`
+
 
  * create a modified `qucsMODULEguiLoad.xml` to 
    * process `VA` and generate an easy to parse file containing Description, Properties,…
