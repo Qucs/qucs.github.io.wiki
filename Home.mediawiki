@@ -1,4 +1,9 @@
-Ideas for further development (work in progress)
+== Development Status ==
+
+for version [[Development-status-for-0.0.18 | 0.0.18]]
+
+
+== Ideas for further development (work in progress) ==
 
 
 {| border="1" cellpadding="20" cellspacing="0"
