@@ -15,14 +15,15 @@ The proposal is to make all components subclasses of QGraphicsItem and the schem
 
 * 2014/03/17 see [https://github.com/Qucs/qucs/tree/QGraphics_test] for a cherry-picked set of commits, rebased on current master.
 
-* See [https://github.com/Qucs/qucs/tree/QGraphics_test] for a simple test that most importantly:
+* See [https://github.com/Qucs/qucs/tree/QGraphics_test] for a simple proof of concept:
+  * sections where commented out, grep look for the `!out` marker withing commented code
   * sets the schematic as a `QGraphicsView`
   * subclass `Component` from `QGraphicsItem`
   * implemented rudimentary `Component::paint` enabling to draw components
   * can pick and place components into schematic
-  * that is pretty much that is it
-  * ... a few other tests, as I (Guilherme) not yet really familiar with QGraphics Framework
-  * Note: sections where commented out, grep look for the `!out` marker withing commented code
+  * that is pretty much all it does
+  * draws the grid, sets the background color, and enable some interaction with the scrolbar/zoom
+  * ... I (Guilherme) tried a few other things, I am not yet really familiar with QGraphics Framework
 
 * See below an screenshot for the current status of the branch `QGraphics_test`
 ![figure](https://github.com/Qucs/qucs.github.io/wiki/images/QGraphics_test-snap.png)
