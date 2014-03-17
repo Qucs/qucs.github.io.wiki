@@ -9,7 +9,18 @@ The proposal is to make all components subclasses of QGraphicsItem and the schem
 
 * There is a proof of concept here https://github.com/ClemensFMN/QucsQT5PoC which allows placement of components, connecting them via wires, and exporting the schematic as a netlist. Component attributes (e.g. resistance...) is not implemented; this should be no big issue. What is complicated, though, is the drawing of wires on a grid in a rectangular fashion. It is also unclear how to integrate this standalone approach back into qucs.
 
-* There is one branch "new_GraphicsView" on sourceforge git, one at Github  [https://github.com/guitorri/qucs/tree/GraphicsView] which are based on the current qucs source. Components subclass QGraphicsItem, but currently no wries are supported.
+* ~~There is one branch "new_GraphicsView" on sourceforge git, one at Github  [https://github.com/guitorri/qucs/tree/GraphicsView] which are based on the current qucs source. Components subclass QGraphicsItem, but currently no wries are supported.~~
+
+* 2014/03/17 see [https://github.com/Qucs/qucs/tree/QGraphics_test] for a cherry-picked set of commits, rebased on current master.
+
+* See [https://github.com/Qucs/qucs/tree/QGraphics_test] for a simple test that most importantly:
+  * sets the schematic as a `QGraphicsView`
+  * subclass `Component` from `QGraphicsItem`
+  * implemented rudimentary `Component::paint` enabling to draw components
+  * can pick and place components into schematic
+  * that is pretty much that is it
+  * ... a few other tests, as I (Guilherme) not yet really familiar with QGraphics Framework
+  * Note: sections where commented out, grep look for the `!out` marker withing commented code
 
 * In the move we should attempt to clearly separate the logic from the graphics and UI. That would make easier if we decide to change again the graphics in the future.
 
