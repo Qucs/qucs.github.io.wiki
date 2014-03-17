@@ -2,6 +2,13 @@
 
 for version [[Development-status-for-0.0.18 | 0.0.18]]
 
+== Note ==
+
+You can clone this wiki repository with:
+
+ <nowiki>git clone https://github.com/Qucs/qucs.github.io.wiki.git qucs-devel-wiki </nowiki>
+
+This is handy if you want to edit it offline, add figures and the like.
 
 == Ideas for further development (work in progress) ==
 
