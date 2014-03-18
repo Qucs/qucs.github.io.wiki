@@ -23,7 +23,7 @@ already ported (mostly the (ii) cases) as these wouldn't be touched by
 the transition to QGraphics. But this would mean cherry-picking commits 
 and / or manual porting of partial commits.
 
-Below you have a commented `git log --pretty=oneline` from `remove_Qt3PtrlList`. I did some bad decisions, but nevertheless, several commits can be `cherry-pick`ed and retified rather easily. Read if from bottom (old) to top (new).
+Below you have a commented `git log --pretty=oneline` from `remove_Qt3PtrlList`. I (Guilherme) did some bad decisions, but nevertheless, several commits can be `cherry-pick`ed and retified rather easily. Read if from bottom (old) to top (new).
 
 Notes:
 
@@ -81,6 +81,7 @@ Notes:
 
 ## Sorting out the `remove_Qt3PtrlList` good/bad commits
 
+ * read from bottom to top
 
 ```
 (**)
@@ -169,7 +170,7 @@ c78769878d395e9078e9df201b47f958d4b1bb7c ported component Lines list
   * USABLE ported `Diagrams, `DocDiags`, watch for `QListIterator` -> `forach`
 
 3923898e3c653d33ffa150827b4a7a348fa55b9c started porting Q3PtrList to QList
-  * NOT GOOD REWORK split in into manageable commits, skip this, pick the above ones
+  * NOT GOOD REDO split in into manageable commits, leave this for later, pick the above ones
   * converted `Props`, widespread use of `QListIterator`, maybe better if replaced with `foreach`
   * `QMutableListIterator` is needed in some places
   * converted mouse `movingElements`
