@@ -2,7 +2,7 @@
 
 ## Proposed workflow
 
-This is proposal about the usage of dynamically compiled Verilog-A devices into Qucs. It reuses some of the features already available since 0.0.16 (see Mike Notes). However the changes presented here greatly improve matters on the side of compiling and loading Verilog-A modules dynamically. There will be no need to recompile Qucs and QucsAtor to add new models. Model symbols and properties for Qucs as well as the compiled modules for QucsAtor will be loaded dynamically during runtime. I will enable users to independently add models to Qucs, either their own creations or Verilog-A models/modules available from elsewhere (provided ADMS is capable of handling them).
+This is proposal about the usage of dynamically compiled Verilog-A devices into Qucs. It reuses some of the features already available since 0.0.16 (see [Mike Notes](http://qucs.sourceforge.net/docs/Qucs_Verilog_ANotes.pdf)). However the changes presented here greatly improve matters on the side of compiling and loading Verilog-A modules dynamically. There will be no need to recompile Qucs and QucsAtor to add new models. Model symbols and properties for Qucs as well as the compiled modules for QucsAtor will be loaded dynamically during runtime. I will enable users to independently add models to Qucs, either their own creations or Verilog-A models/modules available from elsewhere (provided ADMS is capable of handling them).
 
 ---
 
@@ -15,7 +15,7 @@ This is proposal about the usage of dynamically compiled Verilog-A devices into 
 
 ## 2 Qucs - load symbols and properties
 
-The following is supported since 0.0.16 (see Mike Notes). Se below for proposal to allow dynamic load
+The following is supported since 0.0.16 (see [Mike Notes](http://qucs.sourceforge.net/docs/Qucs_Verilog_ANotes.pdf)). Se below for proposal to allow dynamic load
 
  * The `VA` is added to the project
    * syntax highlight is active
@@ -78,11 +78,11 @@ Finally, to the actual loading of dynamic modules symbols and properties can tak
 
 # 3 QucsAtor - compile VA module as dynamic library
 
-Most of the following is already implemented in the branch `dynamic-loader-rebase140211`.
+~~Most of the following is already implemented in the branch `dynamic-loader-rebase140211`.~~
 
-See example by the end of this notes.
+~~See example by the end of this notes.~~
 
-Some of the files mentioned below are already placed on the example project located at `~/git/qucs/va_loader_inverter_prj`
+~~Some of the files mentioned below are already placed on the example project located at `~/git/qucs/va_loader_inverter_prj`~~
 
 The dynamic library `[module].{so,dylib,dll}` has to be compiled before launching QucsAtor
 
@@ -156,15 +156,19 @@ Main QucsAtor source. It makes use of the functions described above:
   * module::registerDynamicModules ()
 
 
-## qucsMODULEcoreload.xml
+## qucsMODULEcore.xml
 
-This is a modified version of `qucsMODULEcore.xml`. It just appends the following snippet to the `.core.cpp` file (properly replacing the module name `mypotentiometer` in this case). This piece of code is needed to add the dynamic module function pointers into their respective factories during library load.
+The file `qucsMODULEcore.xml` was modified to emit the loader interface. It just appends the following snippet to the `.core.cpp` file (properly replacing the module name `mypotentiometer` in this case). This piece of code is needed to add the dynamic module function pointers into their respective factories during library load.
+
+Note the last argument `-A dylib` which is parsed and used to emit the dynamic loader code.
+
+`amdsXml ... -e qucsMODULEcore.xml -A dylib`
 
 ```
 // loader constructor interface
 extern "C" {
-  class proxy { public:
-    proxy(){
+  class va_proxy { public:
+    va_proxy(){
       // register the constructor and the definitions with the global factories
       // Note that ::create and ::definition are handled by expanding the CREATOR define constructor
       factorycreate["mypotentiometer"] = mypotentiometer::create;
@@ -172,7 +176,7 @@ extern "C" {
     }
   };
   // our one instance of the proxy
-  proxy p;
+  va_proxy p;
 }
 ```
 
@@ -208,7 +212,7 @@ What remains is the proper registration of loaded classes into the QucsAtor inte
 
  * Windows
    * Compiles fine, uses`LoadLibrary`, `FreeLibrary` to handle the dynamic libraries
-   * With MinGW while compiling the dynamic library it is not possible to leave the `factorycreate` and `factorydef` undefined or postpone the resolution to load time (as on Linux/OSX). One need to either create a `.def` file or a `import library` to enable symbol resolution without resorting to static linkage. See [import library](http://stackoverflow.com/questions/17601949/building-a-shared-library-using-gcc-on-linux-and-mingw-on-windows) and [draw example](https://github.com/guitorri/draw) for a test example.
+   * ~~ With MinGW while compiling the dynamic library it is not possible to leave the `factorycreate` and `factorydef` undefined or postpone the resolution to load time (as on Linux/OSX). One need to either create a `.def` file or a `import library` to enable symbol resolution without resorting to static linkage. See [import library](http://stackoverflow.com/questions/17601949/building-a-shared-library-using-gcc-on-linux-and-mingw-on-windows) and [draw example](https://github.com/guitorri/draw) for a test example.~~ Fixed, the library links agains `libqucs`, which has the factories defined.
 
  * ~~Qucs header files and admsXml XML files for Qucs need to be installed~~
 
