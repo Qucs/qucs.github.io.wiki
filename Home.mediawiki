@@ -24,11 +24,6 @@ https://github.com/Qucs/qucs/wiki
 |
 |See branch [[remove_Qt3PtrList]].
 |-
-|Move to QGraphicsFramework
-|long term goal
-|
-|see [[QGraphicsFramework]]
-|-
 |Extend QucsConv to work with later Spice versions
 |
 * Evaluate what the current implementation of qucsconv is already capable doing
