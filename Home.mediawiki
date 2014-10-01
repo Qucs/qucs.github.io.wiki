@@ -29,11 +29,6 @@ https://github.com/Qucs/qucs/wiki
 |
 |see [[QGraphicsFramework]]
 |-
-|Qucs Verilog-A dynamic loader
-|
-|Guilherme
-|see [[Notes Verilog A dynamic loader]]
-|-
 |Extend QucsConv to work with later Spice versions
 |
 * Evaluate what the current implementation of qucsconv is already capable doing
